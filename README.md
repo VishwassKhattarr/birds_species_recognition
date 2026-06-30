@@ -1,4 +1,4 @@
-````markdown
+
 # Bird Species Recognition on Edge Devices
 
 An end to end bird species recognition pipeline designed for deployment on resource constrained edge devices such as the Raspberry Pi. The project focuses on developing efficient deep learning models for bioacoustic classification using the BirdCLEF dataset and evaluating their suitability for real world biodiversity monitoring.
